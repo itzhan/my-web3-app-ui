@@ -15,16 +15,12 @@ type HeaderProps = {
 export default function Header({
   title = "TSender",
   right,
-  sticky = true,
-  className,
   showConnectButton = true,
 }: HeaderProps) {
   return (
     <header
       className={[
-        "w-full border-b border-neutral-200 bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/60",
-        sticky ? "sticky top-0 z-50" : "",
-        className ?? "",
+        "w-full border-b border-neutral-200 bg-white/70 backdrop-blur h-15"
       ]
         .filter(Boolean)
         .join(" ")}
